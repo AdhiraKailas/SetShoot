@@ -3,7 +3,7 @@
 const sceneList = document.getElementById("sceneList"); //Find the HTML element whose ID is sceneList and store a reference to it in a variable.
 const castList = document.getElementById("castList");
 
-const addSceneBtn = document.getElementById("addSceneBtn"); //for js to listen to the click of these buttons
+const addSceneBtn = document.getElementById("addSceneBtn"); // for js to listen to the click of these buttons
 const addCastBtn = document.getElementById("addCastBtn");
 const generateBtn = document.getElementById("generateBtn");
 
@@ -18,7 +18,7 @@ function addScene(scene = {}) {
 
     sceneDiv.className = "scene-entry"; //giving the new element a class
 
-    sceneDiv.innerHTML = `  //lets js insert html content inside an element
+    sceneDiv.innerHTML = `
         <label>Scene Number</label>
         <input type="text" class="scene-number"
                placeholder="e.g. 1" required
