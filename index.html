@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<!--semantic elements helps to organise webpage logically-->
+<html lang="en"> <!--Outermost container of the application-->
+<head>  <!--contains info about the webpage-->
+    <meta charset="UTF-8"> <!--type of character encoding used-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--configuring visible area of webpage+webpage width match device width + sets initial zoom level=0-->
+
+    <title>SetShoot | Film Call Sheet</title> <!--browser tab title-->
+
+    <link rel="stylesheet" href="style.css"> <!--connecting html file to css file-->
+</head>
+
+<body> <!--for user to see-->
+
+<header class="header"> <!--contains application branding-->
+    <h1>SetShoot</h1> <!--Main heading-->
+    <p>Your Film Day, Organised.</p>  <!--app's tagline-->
+</header>
+
+<main class="container">  <!-- Primary content of the webpage-->
+
+    <!-- SHOOT DETAILS -->
+    <section class="card">  <!--section - groups related content together , card - consistent appearance -->
+        <h2>Shoot Day Details</h2>
+
+        <label for="shootDate">Shoot Date</label> <!--input field-->
+        <input type="date" id="shootDate" required> <!--actual input happens here-->
+
+        <label for="location">Shooting Location</label>
+        <input type="text" id="location"
+               placeholder="Enter shooting location" required>
+
+        <label for="generalCall">General Call Time</label>
+        <input type="time" id="generalCall" required>
+    </section>
+
+    <!-- SCENES -->
+    <section class="card">
+        <h2>Scene Details</h2>
+
+        <div id="sceneList"></div> <!--div - generic container : groups elements together-- ><! --dynamic content addition from Javascript-->
+
+        <button type="button" id="addSceneBtn">
+            + Add Scene
+        </button>
+    </section>
+
+    <!-- CAST -->
+    <section class="card">
+        <h2>Cast Details</h2>
+
+        <div id="castList"></div>
+
+        <button type="button" id="addCastBtn">
+            + Add Cast Member
+        </button>
+    </section>
+
+    <!-- GENERATE -->
+    <button type="button" id="generateBtn" class="generate-btn"> <!--id identifies a particular element, class can be shared by multiple elements-->
+        Generate Call Sheet
+    </button>
+
+    <!-- OUTPUT -->
+    <section id="callSheet" class="card hidden">
+        <div id="callSheetContent"></div>
+
+        <button type="button" id="printBtn">
+            Print Call Sheet
+        </button>
+    </section>
+
+</main>
+
+<!--connecting Javascript -->
+<script src="script.js"></script>
+
+</body>
+</html>

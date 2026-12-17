@@ -1,0 +1,192 @@
+
+/* GLOBAL RESET */
+* {  /*Select every html elements on this webpage */
+    margin: 0; /* Space outside the box */
+    padding: 0; /* Space inside the box */
+    box-sizing: border-box; /*The padding and border are included within specified width(every elements dimensions to behave predictably */
+}
+
+/* PAGE STYLING*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #172B45;
+    color: #E9DFC9; /* text color */
+    padding: 30px 20px; /* top-bottom padding & left-right padding */
+}
+
+/* HEADER */
+.header { /* selecting a class from HTML */
+    text-align: center;
+    margin-bottom: 40px; /*space below the header */
+}
+
+.header h1 {
+    color: #E9DFC9;
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #C6C0B3;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER - main content area*/
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* CARDS */
+.card {
+    background-color: #E9DFC9;
+    color: #172B45;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #D4C7AD;
+}
+
+/* SECTION HEADINGS */
+.card h2 {
+    color: #172B45;
+    margin-bottom: 22px;
+    font-size: 23px;
+}
+
+/* LABELS */
+label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    color: #172B45;
+}
+
+/* INPUT FIELDS */
+input {
+    width: 100%;
+    padding: 12px;
+    background-color: #F7F3EA;
+    border: 1px solid #D4C7AD;
+    border-radius: 6px;
+    color: #172B45;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    background-color: #172B45;
+    color: #E9DFC9;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #294465;
+}
+
+/* GENERATE BUTTON */
+.generate-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    background-color: #B89558;
+    color: #172B45;
+}
+
+/* HIDDEN ELEMENTS */
+.hidden {
+    display: none;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) { /*media query - to adjust the interface to mobile screen */
+    body {
+        padding: 20px 12px;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+
+
+/* SCENE AND CAST ENTRIES */
+.scene-entry,
+.cast-entry {
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #D4C7AD;
+    border-radius: 8px;
+}
+
+/* REMOVE BUTTONS */
+.remove-btn {
+    background-color: #8B4545;
+    color: white;
+}
+
+/* CALL SHEET OUTPUT */
+#callSheetContent {
+    line-height: 1.8;
+}
+
+#callSheetContent h1,
+#callSheetContent h2 {
+    margin-bottom: 15px;
+}
+
+#callSheetContent hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #D4C7AD;
+}
+
+/* PRINT LAYOUT */
+@media print {
+    @page {
+        margin: 15mm;
+    }
+
+    body {
+        background: white;
+        color: black;
+        padding: 0;
+    }
+
+    body > .header,
+    main > section:not(#callSheet),
+    main > .generate-btn,
+    #printBtn {
+        display: none !important;
+    }
+
+    #callSheet {
+        display: block !important;
+        background: white;
+        color: black;
+        border: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    #callSheetContent {
+        color: black;
+    }
+
+    #callSheetContent h1,
+    #callSheetContent h2 {
+        color: black;
+    }
+}
